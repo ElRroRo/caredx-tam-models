@@ -96,7 +96,6 @@ Local copies of these documents were kept while the models were built. They are 
 
 - These are ceilings at the frequency Medicare covers. The gap between the ceiling and the tests actually run is penetration, and it is deliberately not modelled.
 - Some inputs are judgement and are labelled as such: the cadence after year 3, the for-cause rates, the payable shares and the coverage-scenario timing. Each judgement input is varied in at least one scenario.
-- AI tools assisted the research and the code. Each cited claim was checked against its source in a separate pass. Where a check changed something, the docs say so.
 - As of December 2026. **This is not investment advice.**
 
 ## License

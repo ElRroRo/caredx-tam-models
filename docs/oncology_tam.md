@@ -3,7 +3,7 @@
 **As of:** December 17, 2026 | **Workbook:** `workbooks/CDNA_HPV_ctDNA_Testing_TAM_2025-2030.xlsx` (live formulas, 11 sheets) | **Engine:** `oncology/onc_engine.py`, inputs `oncology/onc_inputs.json` (written by `make_onc_inputs.py`) | **Volumes only, no dollars.**
 
 **How it was checked:**
-- Two AI-assisted research passes did the reading: one on inputs, one on market share.
+- Two research passes did the reading: one on inputs, one on market share.
 - Four independent checking passes opened the cited sources.
 - On the inputs report, 115 claims were checked: 79 supported, 16 partly, 14 not in source, 4 uncited, 2 contradicted. Both contradicted items were coverage dates. The verbatim CMS text shows one pass read revision dates and the other read coverage dates (section 6).
 - On the market-share report, 29 claims were checked: 17 supported, 7 partly, 5 not in source (all five are its competitor-volume guesses), 0 contradicted.
