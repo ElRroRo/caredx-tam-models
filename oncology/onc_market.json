@@ -1,0 +1,271 @@
+{
+ "subtitle": "NavDx actuals (company filings, CMS claims) set against the Base ceiling. 'derived' = arithmetic on the cited figures, shown in the note column.",
+ "blocks": [
+  {
+   "title": "NavDx (Naveris, now CareDx) observed volume",
+   "columns": [
+    "Period",
+    "Tests",
+    "Revenue ($k)",
+    "Revenue per test ($)",
+    "",
+    "",
+    "",
+    "",
+    "Source / derivation"
+   ],
+   "rows": [
+    [
+     "Q3 2025",
+     11222,
+     9096,
+     811,
+     "",
+     "",
+     "",
+     "",
+     "derived: Q3'26 15,150 / 1.35 (+35% YoY vs Naveris-reported 3Q25); revenue = 10-Q pro forma $109,151k - reported $100,055k"
+    ],
+    [
+     "FY2025",
+     41949,
+     34337,
+     811,
+     "",
+     "",
+     "",
+     "",
+     "revenue audited (8-K/A EX-99-1); tests derived = patient-testing revenue $34,021k / Q3'25 implied $811 per test; range at $770-$823 (2026 figures) = 41,337-44,183"
+    ],
+    [
+     "Q1 2026",
+     "n/d",
+     10811,
+     "n/d",
+     "",
+     "",
+     "",
+     "",
+     "8-K/A EX-99-2 (unaudited)"
+    ],
+    [
+     "Q2 2026",
+     "n/d",
+     11867,
+     "n/d",
+     "",
+     "",
+     "",
+     "",
+     "derived: 9M'26 pro forma $411,688k - reported $389,010k = 1H'26 $22,678k, minus Q1"
+    ],
+    [
+     "Q3 2026",
+     15150,
+     12500,
+     823,
+     "",
+     "",
+     "",
+     "",
+     "CareDx Q3'26 deck p.12/14/15; 10-Q p.19"
+    ],
+    [
+     "Q4 2026 guide",
+     "15,000-17,000",
+     "~13,200",
+     825,
+     "",
+     "",
+     "",
+     "",
+     "CareDx Q3'26 deck p.17"
+    ],
+    [
+     "FY2026E",
+     59654,
+     "~48,400",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "derived: 1H'26 revenue / $770-$823 + Q3 + Q4 guide -> 57,705-61,602"
+    ]
+   ],
+   "note": "Cumulative: >100,000 tests / >40,000 patients by 2025-11-17 (Naveris); >130,000 tests by 2026-07-07 (CareDx 8-K). ~2,000 active ordering physicians (Q1'26 deck)."
+  },
+  {
+   "title": "Medicare fee-for-service claims, HCPCS 0356U, all US billers (data.cms.gov)",
+   "columns": [
+    "Year",
+    "Services",
+    "Beneficiaries",
+    "Avg allowed ($)",
+    "Billing labs",
+    "",
+    "",
+    "",
+    "Note"
+   ],
+   "rows": [
+    [
+     2023,
+     700,
+     684,
+     811,
+     1,
+     "",
+     "",
+     "",
+     "Naveris Durham NC (NPI 1740906585) only; OPC coverage from 2023-06-26"
+    ],
+    [
+     2024,
+     4481,
+     2871,
+     1545,
+     1,
+     "",
+     "",
+     "",
+     "Naveris Durham only; ADLT $1,800 from 2024-04-01. CY2025 file not yet released"
+    ]
+   ],
+   "note": "Medicare FFS only (excludes Medicare Advantage). Medicare paid ~37% of Naveris FY2025 revenue (8-K/A)."
+  },
+  {
+   "title": "NavDx vs the Base ceiling",
+   "columns": [
+    "Year",
+    "NavDx tests",
+    "Base ceiling",
+    "NavDx share of ceiling",
+    "",
+    "",
+    "",
+    "",
+    "Note"
+   ],
+   "rows": [
+    [
+     2025,
+     41949,
+     285017,
+     0.14718069448489038,
+     "",
+     "",
+     "",
+     "",
+     "ceiling includes anal SCC from 2025 (coverage effective for 1/8/2025, published late 2025)"
+    ],
+    [
+     2026,
+     59654,
+     290652,
+     0.20524066655560985,
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "2026 Q4 run-rate x4",
+     64000,
+     290652,
+     0.22019457268461778,
+     "",
+     "",
+     "",
+     "",
+     "Q4 guide midpoint 16,000 x 4"
+    ]
+   ],
+   "note": "The ceiling is every eligible patient on the full MolDX schedule. Real practice is far below it (O12: mean 2.6 tests per patient over ~28 months), so share of ceiling is not market share."
+  },
+  {
+   "title": "Who else tests HPV-associated cancers in blood (status, not volume)",
+   "columns": [
+    "Test / lab",
+    "Type",
+    "Medicare coverage for HPV+ OPC / anal surveillance",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Evidence"
+   ],
+   "rows": [
+    [
+     "NavDx (CareDx)",
+     "HPV tumor-tissue-modified viral DNA, ddPCR",
+     "Yes (A58376)",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "only biller of 0356U in 2023-24 Medicare claims"
+    ],
+    [
+     "Signatera (Natera)",
+     "tumor-informed MRD",
+     "No (covered for ICI monitoring, other tumors)",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "Natera Q3'26 deck: head & neck an 'emerging indication'"
+    ],
+    [
+     "Mayo DHPVA (HPV-16) / DHPVR (5 types), UMich MyHPVscore (6 types)",
+     "tumor-informed MRD",
+     "No: covered for HPV-NEGATIVE head & neck only",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "A58376 text"
+    ],
+    [
+     "Mayo DHPVA/DHPVR, UMich MyHPVscore",
+     "in-house HPV ctDNA ddPCR",
+     "No",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "lab catalogues; volumes not disclosed"
+    ],
+    [
+     "HPV-SEQ (Sysmex, 0470U)",
+     "HPV ctDNA sequencing",
+     "No",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "0 Medicare FFS claims in 2024"
+    ],
+    [
+     "Academic LDTs (MGH HPV-DeepSeek, MSK, DFCI)",
+     "research / in-house",
+     "No",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "trial cohorts only"
+    ]
+   ],
+   "note": "No competitor discloses HPV-specific volumes. NavDx is very likely the large majority of HPV-specific ctDNA testing (judgement: ~85-95%); The research pass's competitor volume table rests on assumed percentages and is not used here."
+  }
+ ]
+}
